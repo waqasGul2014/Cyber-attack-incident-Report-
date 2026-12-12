@@ -69,8 +69,7 @@ sudo iptables -A INPUT -p tcp --tcp-flags SYN,ACK,FIN,RST RST -j DROP
 
 ## 👤 Author
 
-**Waqas Gul**: Aspiring SOC Analyst
-🔗 [LinkedIn](#) · 📧 your-email@example.com
+**Waqas Gul**: Aspired  SOC Analyst
 
 ---
 *This project was performed in an isolated home lab for learning purposes.*
